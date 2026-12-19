@@ -1,0 +1,7 @@
+# Full textbook text extracted from copyrighted PDFs: keep it local only
+textbook/
+__pycache__/
+*.pyc
+# Local API credentials (never commit)
+.env
+*.key
