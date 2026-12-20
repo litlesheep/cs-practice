@@ -1,7 +1,7 @@
 # 計概多選題練習網站
 
 ## 怎麼打開
-**直接雙擊 `index.html`** 就能作答。收錄兩本課本：Brookshear《Computer Science: An Overview》第 0～12 章，以及 Forouzan《Foundations of Computer Science》第 1～22 章與附錄 B（UML），都有固定題庫，免費、可離線。
+**直接雙擊 `index.html`** 就能作答。收錄兩本課本：Brookshear《Computer Science: An Overview》第 0～12 章，以及 Forouzan《Foundations of Computer Science》第 1～22 章與附錄 B（UML），另有「課外延伸」題庫（資料結構、演算法、AIMA 人工智慧、機器學習、資料科學等兩本課本沒教的考點）。都是固定題庫，免費、可離線。
 
 ## （選用）AI 即時出題
 目前沒有啟用。之後如果有 Claude API 憑證，可以雙擊 `啟動出題網站.bat`，首頁就會多出「AI 即時出題」，每次依課本內容重新出題。
@@ -43,6 +43,7 @@ Claude API 和 claude.ai / Claude Code 訂閱是**分開的帳號與計費**，�
 - `index.html`、`js/app.js`、`js/bank.js`、`style.css` — 網頁
 - `data/ch0.js ～ ch12.js` — Brookshear 固定題庫
 - `data/f1.js ～ f22.js`、`fB.js` — Foundations（Forouzan）固定題庫
+- `data/x1.js ～ x7.js` — 課外延伸題庫（資料結構、演算法、AIMA、機器學習、系統與網路補充、資料科學）；沒有課本頁碼，詳解標註參考主題或 AIMA 4e 章節
 
 ## 新增章節
 1. 把課本文字放到 `textbook/chN.txt`（每頁開頭 `=== Textbook p.頁碼 ===`）

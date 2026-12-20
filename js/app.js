@@ -37,13 +37,15 @@
     return arr;
   }
   function pageLabel(ch, p) {
+    // Extra (non-textbook) chapters give a reference string instead of a page number.
+    if (typeof p === "string") return escapeHtml(p);
     const pdf = p - (ch.pdfOffset || 0);
     const book = (window.BOOKS || []).find(b => b.id === ch.book);
     return `${book ? book.label : "課本"} p.${p}` + (ch.pdfOffset ? `（PDF 第 ${pdf} 頁）` : "");
   }
   function questionPages(q) {
-    const ps = [...new Set(q.options.map(o => o.p).filter(Boolean))].sort((a, b) => a - b);
-    return ps;
+    const ps = [...new Set(q.options.map(o => o.p).filter(Boolean))];
+    return ps.every(p => typeof p === "number") ? ps.sort((a, b) => a - b) : ps;
   }
 
   // ---------- grading ----------

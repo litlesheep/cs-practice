@@ -1,7 +1,8 @@
 // 課本
 window.BOOKS = [
   { id: "brookshear", name: "Computer Science: An Overview（Brookshear）", label: "Brookshear" },
-  { id: "foundations", name: "Foundations of Computer Science（Forouzan）", label: "Foundations" }
+  { id: "foundations", name: "Foundations of Computer Science（Forouzan）", label: "Foundations" },
+  { id: "extra", name: "課外延伸（資料結構・演算法・AIMA・機器學習・資料科學）", label: "課外" }
 ];
 
 // 章節資訊（課本頁碼 = PDF 頁碼 + pdfOffset）；沒寫 book 的屬於 Brookshear
@@ -41,7 +42,14 @@ window.CHAPTER_META = [
   { id: "f20", book: "foundations", title: "Foundations Ch 20 — Artificial Intelligence", pdfOffset: 470 },
   { id: "f21", book: "foundations", title: "Foundations Ch 21 — Introduction to Social Media", pdfOffset: 514 },
   { id: "f22", book: "foundations", title: "Foundations Ch 22 — Social and Ethical Issues", pdfOffset: 514 },
-  { id: "fB", book: "foundations", title: "Foundations Appendix B — Unified Modeling Language (UML)", pdfOffset: 546 }
+  { id: "fB", book: "foundations", title: "Foundations Appendix B — Unified Modeling Language (UML)", pdfOffset: 546 },
+  { id: "x1", book: "extra", title: "Extra 1 — Trees, Heaps & Hashing", pdfOffset: 0 },
+  { id: "x2", book: "extra", title: "Extra 2 — Graphs", pdfOffset: 0 },
+  { id: "x3", book: "extra", title: "Extra 3 — Algorithm Analysis & Design", pdfOffset: 0 },
+  { id: "x4", book: "extra", title: "Extra 4 — AIMA: Agents, Search & Games", pdfOffset: 0 },
+  { id: "x5", book: "extra", title: "Extra 5 — AIMA: Logic, Probability & Machine Learning", pdfOffset: 0 },
+  { id: "x6", book: "extra", title: "Extra 6 — Systems, Networks, Databases & Tools", pdfOffset: 0 },
+  { id: "x7", book: "extra", title: "Extra 7 — Data Science & Social Computing", pdfOffset: 0 }
 ];
 window.CHAPTER_META.forEach(m => { m.book = m.book || "brookshear"; });
 
